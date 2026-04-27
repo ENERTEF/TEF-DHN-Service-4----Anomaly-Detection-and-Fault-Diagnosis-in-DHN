@@ -71,7 +71,7 @@ It leverages:
 * **Service 2** → Provides expected future demand (forecast baseline)
 * **Service 3** → Provides simulated system behaviour
 
-👉 **Service 4 integrates all of them** to detect anomalies in both:
+**Service 4 integrates all of them** to detect anomalies in both:
 
 * Real operation
 * Forecasted behaviour
@@ -119,11 +119,7 @@ From Services 1, 2, 3 datasets:
 
 ## 3. Data Description
 
-This service reuses and integrates datasets from:
-
-* **Service 1 – Consumption Optimisation**
-* **Service 2 – Demand Forecasting**
-* **Service 3 – Digital Twin**
+This service reuses and integrates DHN datasets.
 
 ---
 
